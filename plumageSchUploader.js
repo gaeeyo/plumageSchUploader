@@ -10,8 +10,8 @@
 // 7日前から3週間分をアップロードします。
 // 
 
-var _userAgent = 'plumageSchUploader/1.0.0';
-var _uploadUrl = 'http://cal.syoboi.jp/sch_upload';
+var _userAgent = 'plumageSchUploader/1.0.1';
+var _uploadUrl = 'https://cal.syoboi.jp/sch_upload';
 var _trace = 0;	// デバッグ出力
 var _day   = 24*60*60*1000;		// 1日の時間
 
